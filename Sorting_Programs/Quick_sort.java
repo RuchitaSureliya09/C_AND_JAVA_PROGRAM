@@ -9,13 +9,18 @@ public class Quick_sort {
 
         int a[] = new int[n];
 
-        System.out.println("Enter elements : ");
         for (int i = 0; i < n; i++) {
+            System.out.print("Enter element[" + i + "] : ");
             a[i] = sc.nextInt();
         }
 
         Quick_sort obj = new Quick_sort();
         obj.quicksort(a, 0, n - 1);
+
+        System.out.println("\nAfter Quick sort : ");
+        for (int i = 0; i < n; i++) {
+            System.out.print(a[i] + " ");
+        }
     }
 
     void quicksort(int a[], int low, int high) {
