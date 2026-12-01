@@ -1,3 +1,8 @@
+// Given an array, rotate the array to the right by k steps, where k is non-negative.
+// Example 1:
+// Input: nums = [1,2,3,4,5,6,7], k = 3
+// Output: [5,6,7,1,2,3,4]
+
 import java.util.Scanner;
 
 public class Right_rotate_array {
@@ -7,7 +12,7 @@ public class Right_rotate_array {
         System.out.println("Enter number of elements : ");
         int n = sc.nextInt();
 
-        int nums[] = new int[n+1];
+        int nums[] = new int[n + 1];
 
         System.out.println("Enter Elements : ");
         for (int i = 0; i < n; i++) {
